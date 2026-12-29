@@ -73,7 +73,7 @@ MetaSpool LE 已内置 `llama.cpp` 推理引擎（`runtime/llama`），安装包
 - **100% 本地闭环**：无安装程序、无遥测上报、无云端中转服务器。
 - **VirusTotal 公开扫描报告（`v1.0.0`）**：
   - [`MetaSpool LE.exe` (53.5 KB)](https://www.virustotal.com/gui/file/239e53e7642327c14388f76658e7c3abeb9527bfc306788b2d90d932e50ad7ea) — Microsoft Defender、Malwarebytes、Kaspersky、Bitdefender、ESET、Avast、CrowdStrike、Google 均 0 检出。
-  - [`MetaSpool-LE-v1.0.0-patch.zip` (1.82 MB — 全部应用源码与启动器)](https://www.virustotal.com/gui/file/f0fc6fc1f9af1dc5bf2cef790f0eb65e6a9d8922b95a414cd7c48c31eb368f8a)
+  - [`MetaSpool-LE-v1.0.0-patch.zip` (1.83 MB — 全部应用源码与启动器)](https://www.virustotal.com/gui/file/fbe7482c6954d186506582eb0df9125aabdf6c2ada93a432b9121f8a0816f738)
 - 完整 SHA-256 校验值均随每个版本发布在 [**GitHub Releases**](https://github.com/TOMIHARU-MAKOTO/MetaSpool-LE/releases/latest) 页面。
 
 ---

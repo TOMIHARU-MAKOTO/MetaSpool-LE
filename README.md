@@ -73,7 +73,7 @@ Because **MetaSpool LE** is a free indie tool without a commercial EV Code Signi
 - **100% Local & Private**: No installer, no telemetry, no remote backend.
 - **VirusTotal Reports (`v1.0.0`)**:
   - [`MetaSpool LE.exe` (53.5 KB)](https://www.virustotal.com/gui/file/239e53e7642327c14388f76658e7c3abeb9527bfc306788b2d90d932e50ad7ea) — 0 detections from Microsoft Defender, Malwarebytes, Kaspersky, Bitdefender, ESET, Avast, CrowdStrike & Google.
-  - [`MetaSpool-LE-v1.0.0-patch.zip` (1.82 MB — all app code & launcher)](https://www.virustotal.com/gui/file/f0fc6fc1f9af1dc5bf2cef790f0eb65e6a9d8922b95a414cd7c48c31eb368f8a)
+  - [`MetaSpool-LE-v1.0.0-patch.zip` (1.83 MB — all app code & launcher)](https://www.virustotal.com/gui/file/fbe7482c6954d186506582eb0df9125aabdf6c2ada93a432b9121f8a0816f738)
 - Full SHA-256 checksums are published with every release in [**GitHub Releases**](https://github.com/TOMIHARU-MAKOTO/MetaSpool-LE/releases/latest).
 
 ---
