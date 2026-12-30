@@ -1,0 +1,84 @@
+===============================================================================
+MetaSpool LE (v1.0) — Third-Party Open-Source Software Licenses & Notices
+===============================================================================
+
+MetaSpool LE is a portable local desktop tool built on top of open-source
+software components. We gratefully acknowledge the authors and communities of
+the following projects, each governed by its respective permissive license.
+No GPL/AGPL-licensed components are bundled in this distribution.
+
+-------------------------------------------------------------------------------
+1. Python 3.12 Runtime & Standard Library (Bundled Portable Runtime)
+   License : Python Software Foundation License Version 2 (PSF-2.0)
+   Website : https://www.python.org/
+   Notice  : See python/LICENSE.txt for the full PSF License Version 2 text.
+
+2. FastAPI
+   License : MIT License
+   Website : https://fastapi.tiangolo.com/
+
+3. Starlette
+   License : BSD 3-Clause License
+   Website : https://www.starlette.io/
+
+4. Uvicorn
+   License : BSD 3-Clause License
+   Website : https://www.uvicorn.org/
+
+5. Pydantic & pydantic-core
+   License : MIT License
+   Website : https://docs.pydantic.dev/
+
+6. Pillow (PIL Fork)
+   License : MIT-CMU License (Historical Permission Notice and Disclaimer)
+   Website : https://python-pillow.org/
+
+7. HTTPX & httpcore
+   License : BSD 3-Clause License
+   Website : https://www.python-httpx.org/
+
+8. Google GenAI Python SDK (google-genai)
+   License : Apache License 2.0
+   Website : https://github.com/googleapis/python-genai
+
+9. OpenAI Python SDK (openai)
+   License : Apache License 2.0
+   Website : https://github.com/openai/openai-python
+
+10. AnyIO / Click / python-multipart / WebSockets / Certifi / IDNA / Sniffio
+    License : MIT / BSD / Apache-2.0 / MPL-2.0 (per-package dist-info included
+              under python/Lib/site-packages/*.dist-info/)
+
+11. llama.cpp (llama-server Vulkan Inference Runtime in runtime/)
+    License : MIT License
+    Website : https://github.com/ggml-org/llama.cpp
+    Copyright (c) 2023-2026 The ggml authors
+
+12. SQLite (Bundled via Python Standard Library)
+    License : Public Domain
+    Website : https://www.sqlite.org/
+
+13. Optional User-Imported Offline Vision Models (Not Bundled in MetaSpool LE)
+    Users may optionally import compatible open-weights GGUF vision model packs
+    into models/ (for example, Google Gemma 4 under the Gemma Terms of Use —
+    https://ai.google.dev/gemma/terms — or other compatible GGUF models).
+    Model weights are NOT redistributed inside the MetaSpool LE base package;
+    users remain responsible for complying with the license terms of any model
+    weights they choose to import.
+
+===============================================================================
+MIT License (Summary Notice for MIT-licensed components above)
+===============================================================================
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the software and associated documentation files, to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Software, subject to
+including the original copyright and permission notices. THE SOFTWARE IS PROVIDED
+"AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+===============================================================================
+Apache License 2.0 (Summary Notice for Apache-2.0 components above)
+===============================================================================
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. You may obtain a copy of the
+License at http://www.apache.org/licenses/LICENSE-2.0.

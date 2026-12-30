@@ -85,4 +85,4 @@ Complete manuals are bundled inside the portable archive (and accessible inside 
 - English: `USER_MANUAL_EN.md`
 - 简体中文: `使用手册.md`
 - 正體中文: `使用手冊_繁體.md`
-- Open-Source Licenses & Notices: `THIRD_PARTY_LICENSES.txt`
+- Open-Source Licenses & Notices: [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt)

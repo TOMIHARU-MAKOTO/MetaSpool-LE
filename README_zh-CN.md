@@ -85,4 +85,4 @@ MetaSpool LE 已内置 `llama.cpp` 推理引擎（`runtime/llama`），安装包
 - English: `USER_MANUAL_EN.md`
 - 简体中文: `使用手册.md`
 - 正體中文: `使用手冊_繁體.md`
-- 开源组件许可声明: `THIRD_PARTY_LICENSES.txt`
+- 开源组件许可声明: [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt)
